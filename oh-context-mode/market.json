@@ -1,0 +1,14 @@
+{
+  "published": true,
+  "name": "oh-context-mode",
+  "nameZh": "上下文防爆优化",
+  "description": "智能体上下文窗口防爆与降本优化技能（节省高达 98% Context）。 核心遵循“Think in Code”范式：智能体不是数据处理器，而是代码生成器。 在面对大规模输出、海量日志、大型 JSON、大量文件扫描、测试日志、Playwright 浏览器快照或 API 调试时， 严禁直接把原始数据 dump 到上下文；强制通过本地脚本沙箱执行、文件暂存与 SQLite FTS5/BM25 检索，仅向上下文返回提炼后的摘要。 当用户提到 \"context-mode\", \"oh-context-mode\", \"优化上下文\", \"节省token\", \"上下文超限\", \"大文件分析\", \"分析大量日志\", \"浏览器快照优化\" 时触发。",
+  "descriptionZh": "把海量日志和工具输出留在本地沙箱，用 SQLite 检索后只把摘要送回上下文，避免智能体上下文被原始数据撑爆。",
+  "version": "1.0.0",
+  "author": "mksglu",
+  "category": "developer-tools",
+  "avatar": "assets/avatar.svg",
+  "rankings": [
+    "recommended"
+  ]
+}
