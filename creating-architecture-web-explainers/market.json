@@ -1,0 +1,14 @@
+{
+  "published": true,
+  "name": "creating-architecture-web-explainers",
+  "nameZh": "架构 Web 交互解释器",
+  "description": "Use when turning a technical stack, system architecture, lifecycle, call chain, data flow, deployment flow, or technology comparison into an interactive Chinese web explainer, an editable Archscribe diagram, or a hybrid of both.",
+  "descriptionZh": "把技术栈、系统架构、调用链、数据流或技术对比，做成中文单文件 Web 解释器或可编辑的 Archscribe 架构图。",
+  "version": "",
+  "author": "qiq-mine",
+  "category": "visualization",
+  "avatar": "assets/avatar.svg",
+  "rankings": [
+    "recommended"
+  ]
+}

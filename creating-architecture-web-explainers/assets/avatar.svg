@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="architecture explainer">
+  <!-- Stacked architecture layers for an interactive system explainer. -->
+  <rect width="256" height="256" rx="56" fill="#0369A1"/>
+  <path d="M62 72v112" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="62" cy="72" r="8" fill="#fff"/>
+  <circle cx="62" cy="128" r="8" fill="#fff"/>
+  <circle cx="62" cy="184" r="8" fill="#fff"/>
+  <rect x="86" y="52" width="126" height="40" rx="12" fill="#fff"/>
+  <rect x="86" y="108" width="126" height="40" rx="12" fill="#fff"/>
+  <rect x="86" y="164" width="126" height="40" rx="12" fill="#fff"/>
+</svg>
