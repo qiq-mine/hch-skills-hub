@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="exam extract">
+  <!-- Question sheet being extracted. The 考试宝 wordmark is not used; their terms forbid unauthorized logo display. -->
+  <rect width="256" height="256" rx="56" fill="#D97706"/>
+  <path d="M46 50h72l32 32v112a14 14 0 0 1-14 14H46a14 14 0 0 1-14-14V64a14 14 0 0 1 14-14z" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M118 50v32h32" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M56 116h60M56 140h44M56 164h52" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M178 128h30" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  <path d="M196 112l22 16-22 16" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
