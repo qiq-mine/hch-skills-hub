@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="AI Native Repo">
+  <!-- Repository folder with a spark: team-standard agent repo layout, not a vendor logo. -->
+  <rect width="256" height="256" rx="56" fill="#0F766E"/>
+  <path d="M48 102h46l16 18h90a16 16 0 0 1 16 16v64a16 16 0 0 1-16 16H64a16 16 0 0 1-16-16V102z" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M178 58l7 18 18 7-18 7-7 18-7-18-18-7 18-7z" fill="#fff"/>
+</svg>
