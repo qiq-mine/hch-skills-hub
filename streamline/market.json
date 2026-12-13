@@ -1,0 +1,14 @@
+{
+  "published": true,
+  "name": "streamline",
+  "nameZh": "AI 长期项目护航",
+  "description": "AI 长期项目护航套件 — 从选型到发布的全生命周期工程实践。面向独立开发者和小团队，用 AI 长期开发复杂项目时，解决选型草率、方案看不懂、测试拖开发、疑难修不动、发版出事故等问题。底层按需调用 pstack 的工程纪律能力，用户不需要了解 pstack。本文件是套件总览与路由表；具体阶段由各子技能处理。Triggers: streamline, /streamline, 长期项目, 项目护航, AI开发管理, 项目阶段怎么走.",
+  "descriptionZh": "面向长期用 AI 做复杂项目的护航套件，把选型、方案、执行、测试、止损和发布收成可按阶段调用的工程实践。",
+  "version": "",
+  "author": "qiq-mine",
+  "category": "developer-tools",
+  "avatar": "assets/avatar.svg",
+  "rankings": [
+    "recommended"
+  ]
+}
