@@ -1,0 +1,14 @@
+{
+  "published": true,
+  "name": "oh-marketing-growth",
+  "nameZh": "技术营销与增长",
+  "description": "面向技术产品、AI 应用与开源项目的技术营销与增长工程全流程指南（基于开源 52K stars 项目 marketingskills）。 打破传统一次性提示词的随意性，将资深 CMO 与增长黑客的方法论沉淀为严谨的工程化流转框架： 1. 转化率优化 (CRO)：Landing Page 诊断、跳出率归因、转化漏斗修复； 2. 高转化技术文案 (Copywriting)：清晰优于炫技、核心价值主张 (Value Prop)、PAS/BAB 文案架构； 3. AI-SEO 与知识引擎优化：Schema 结构化标记、LLM/Perplexity 检索友好度、技术文档 SEO 架构； 4. 开发者产品发布与冷启动 (Launch Playbook)：GitHub README 爆款工程化排版、Show HN 发布策略； 5. 增长循环与科学 A/B 测试：指标量化、实验假设设计与最小闭环验证。 当用户提到 \"marketingskills\", \"oh-marketing-growth\", \"技术营销\", \"转化率优化\", \"CRO\", \"文案打磨\", \"AI-SEO\", \"README排版\", \"产品发布冷启动\" 时触发。",
+  "descriptionZh": "技术产品的营销与增长流程：转化率优化、高转化文案、AI-SEO、开发者产品冷启动，以及可量化的增长实验。",
+  "version": "1.0.0",
+  "author": "coreyhaines31",
+  "category": "marketing",
+  "avatar": "assets/avatar.svg",
+  "rankings": [
+    "recommended"
+  ]
+}
