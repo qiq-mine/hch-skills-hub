@@ -1,0 +1,14 @@
+{
+  "published": true,
+  "name": "dify",
+  "nameZh": "Dify 全栈工程规范",
+  "description": "Dify 全栈软件工程规范与代码审查技能套件（面向生产级 LLM 应用开发）。深度适配 Google Antigravity、DeepSeek Harness (DSH) 与 Claude Code。涵盖 Python/Flask/SQLAlchemy 后端审查、React/Next.js/TypeScript 前端审查、组件架构设计、Vitest/RTL 前端测试与 Cucumber/Playwright 端到端自动化测试。Triggers: dify, /dify, dify code review, dify component, dify testing, dify e2e, dify全栈工程.",
+  "descriptionZh": "Dify 全栈生产级工程规范与代码审查套件，涵盖 Python 后端、React 前端、组件架构、行为测试与 Cucumber/Playwright 端到端测试。",
+  "version": "1.0.0",
+  "author": "langgenius",
+  "category": "developer-tools",
+  "avatar": "assets/avatar.svg",
+  "rankings": [
+    "recommended"
+  ]
+}
