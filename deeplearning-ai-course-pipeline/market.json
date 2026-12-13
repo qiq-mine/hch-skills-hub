@@ -1,0 +1,14 @@
+{
+  "published": true,
+  "name": "deeplearning-ai-course-pipeline",
+  "nameZh": "DeepLearning.AI 课程流水线",
+  "description": "Standardized engineering pipeline and operational manual for archiving, localizing, and producing DeepLearning.AI video courses. Use this skill when processing new DeepLearning.AI courses, extracting and formatting 4-format dual-language subtitles, synthesizing Chinese Neural TTS dubbing with elastic timeline alignment and FFmpeg multi-track packaging, verifying asset integrity, or writing comprehensive architectural summary guides.",
+  "descriptionZh": "DeepLearning.AI 课程的标准化本地化流水线：四种双语字幕、神经网络中文配音、FFmpeg 多音轨封装与架构实战指南。",
+  "version": "",
+  "author": "qiq-mine",
+  "category": "education",
+  "avatar": "assets/avatar.png",
+  "rankings": [
+    "recommended"
+  ]
+}
