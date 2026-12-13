@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="ESM API">
+  <!-- API braces in Huawei red. Huawei Cloud ESM calls, distinct from the bare-metal and security-group tiles. -->
+  <rect width="256" height="256" rx="56" fill="#CF0A2C"/>
+  <path d="M108 56c-22 0-34 16-34 36 0 16 12 22 12 36s-12 20-12 36c0 20 12 36 34 36" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M148 56c22 0 34 16 34 36 0 16-12 22-12 36s12 20 12 36c0 20-12 36-34 36" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="128" r="8" fill="#fff"/>
+</svg>
