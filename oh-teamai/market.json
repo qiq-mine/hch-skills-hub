@@ -1,0 +1,14 @@
+{
+  "published": true,
+  "name": "oh-teamai",
+  "nameZh": "团队 AI 资产中台",
+  "description": "团队级 AI 资产中台与配置同步治理技能（基于腾讯开源 TeamAI）。 负责统一团队内部所有成员的 AI 智能体配置：Skills、Rules、Prompt、MCP 配置与环境上下文， 支持在 16+ 款 AI 编程工具（Claude Code, Cursor, Windsurf, Antigravity, Roo Code, Copilot 等）间无缝分发与同步。 支持团队从零初始化 AI 知识仓库、成员加入与拉取更新、通过 PR/MR 审核共享新技能， 以及大型多代码库架构逆向沉淀（Team Wiki）与会话经验回流（Session Learning Share）。 当用户提到 \"teamai\", \"oh-teamai\", \"团队技能同步\", \"团队AI配置\", \"多工具AI同步\", \"团队AI仓库\", \"沉淀团队经验\" 时触发。",
+  "descriptionZh": "把 Skills、Rules 与 MCP 收成团队资产，在多种 AI 编程工具之间同步，并支持团队 Wiki 与会话经验回流。",
+  "version": "1.0.0",
+  "author": "Tencent",
+  "category": "developer-tools",
+  "avatar": "assets/avatar.svg",
+  "rankings": [
+    "recommended"
+  ]
+}
