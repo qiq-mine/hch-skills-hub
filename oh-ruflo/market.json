@@ -1,0 +1,14 @@
+{
+  "published": true,
+  "name": "oh-ruflo",
+  "nameZh": "多智能体蜂群编排",
+  "description": "企业级多智能体协同底座与蜂群编排技能（基于开源项目 Ruflo / 原 claude-flow）。 核心理念“Agent = Model + Harness”：模型负责推理思考，Harness 负责提供环境沙箱、跨会话记忆、314+ MCP 工具与分布式蜂群编排。 具备分层蜂群协调（Hierarchical Swarm）、防漂移拓扑架构（Anti-Drift Topology）、3 阶模型智能路由（确定性脚本→轻量模型→深度推理模型） 以及基于 HNSW 向量检索的长效持久记忆。 当任务涉及大型复杂项目重构、多角色协同开发、跨多机 Agent 联邦、或需要调度复杂 Agent Swarm 时触发。 触发词包括 \"ruflo\", \"oh-ruflo\", \"多agent编排\", \"agent swarm\", \"蜂群编排\", \"智能体协作\", \"多模型路由\" 等。",
+  "descriptionZh": "企业级多智能体协同底座：模型负责推理，Harness 提供沙箱、记忆与工具，并用分层蜂群和三阶模型路由组织协作。",
+  "version": "1.0.0",
+  "author": "ruvnet",
+  "category": "developer-tools",
+  "avatar": "assets/avatar.png",
+  "rankings": [
+    "recommended"
+  ]
+}

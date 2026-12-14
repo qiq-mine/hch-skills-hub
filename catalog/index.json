@@ -1,0 +1,374 @@
+{
+  "source": "qiq-mine/hch-skills-hub",
+  "commit": "37fba584c66c675bb9d0f6f71e77ad01bb5f1ba6",
+  "skills": [
+    {
+      "slug": "agent-relay",
+      "path": "agent-relay",
+      "name": "agent-relay",
+      "nameZh": "跨 CLI 智能体中继",
+      "description": "一句话把边界清楚的任务委托给 Claude Code（cc）、WorkBuddy（wb）、Antigravity（agy）、Codex、OpenCode、DeepSeek Harness（dsh）、Grok Build（grok）或 Kimi Code（kimi）CLI，返回结构化结果并续接原会话；支持静默扫描、启用执行器与默认选择，并可按用途（代码审查、方案挑刺、疑难会诊、工程实现）记住各角色分工。用户要求 agent-relay、跨 Agent 委托、统一调用或调用上述外部 CLI Agent 时使用；不用于普通直接问答或显式 /codex。",
+      "descriptionZh": "一句话把边界清楚的任务委托给 Claude Code、Codex、Antigravity、DeepSeek Harness、Grok、Kimi 等 CLI，返回结构化结果并续接原会话。",
+      "version": "1.0.0",
+      "author": "qiq-mine",
+      "avatar": "agent-relay/assets/avatar.png",
+      "category": "developer-tools",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "ai-native-repo",
+      "path": "ai-native-repo",
+      "name": "ai-native-repo",
+      "nameZh": "AI Native Repo 团队标准",
+      "description": "Apply the AI Native Repo team standard when scaffolding, reviewing, or working in a code repo: directory layout, AGENTS.md, harness.yaml, spec/CodeSpec, changes proposal flow, SDD phases, and checklists. For rigorous working methods (principles, playbooks, adversarial review), see the pstack skill suite（重活方法论见 pstack）；多仓库团队资产中台与配置分发见 oh-teamai。",
+      "descriptionZh": "团队级代码仓库的 AI 编程工程标准：目录分级、AGENTS.md、harness.yaml、spec 与 changes 提案流，以及 SDD 五阶段与质量门禁。",
+      "version": "",
+      "author": "qiq-mine",
+      "avatar": "ai-native-repo/assets/avatar.png",
+      "category": "developer-tools",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "bms-create-ims",
+      "path": "bms-create-ims",
+      "name": "bms-create-ims",
+      "nameZh": "BMS 裸金属私有镜像",
+      "description": "华为云裸金属服务器 (BMS) 私有镜像制作指南 —— 虚拟机内部配置阶段。This skill covers OS installation, partitioning, driver setup, Cloud-Init configuration, security hardening, and cleanup inside the VM. The user handles VM creation and final image export. Triggers: 裸金属服务器, BMS, 私有镜像制作, Cloud-Init, Hi1822, vroce, HPD, bms-network-config, UltraPath, FusionServer/TaiShan drivers, serial console login, partition schemes.",
+      "descriptionZh": "华为云裸金属服务器私有镜像制作指南，覆盖虚拟机内的 OS 安装、分区、驱动、Cloud-Init、网络配置、安全加固与清理。",
+      "version": "",
+      "author": "qiq-mine",
+      "avatar": "bms-create-ims/assets/avatar.png",
+      "category": "cloud-infra",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "creating-architecture-web-explainers",
+      "path": "creating-architecture-web-explainers",
+      "name": "creating-architecture-web-explainers",
+      "nameZh": "架构 Web 交互解释器",
+      "description": "Use when turning a technical stack, system architecture, lifecycle, call chain, data flow, deployment flow, or technology comparison into an interactive Chinese web explainer, an editable Archscribe diagram, or a hybrid of both.",
+      "descriptionZh": "把技术栈、系统架构、调用链、数据流或技术对比，做成中文单文件 Web 解释器或可编辑的 Archscribe 架构图。",
+      "version": "",
+      "author": "qiq-mine",
+      "avatar": "creating-architecture-web-explainers/assets/avatar.png",
+      "category": "visualization",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "deeplearning-ai-course-pipeline",
+      "path": "deeplearning-ai-course-pipeline",
+      "name": "deeplearning-ai-course-pipeline",
+      "nameZh": "DeepLearning.AI 课程流水线",
+      "description": "Standardized engineering pipeline and operational manual for archiving, localizing, and producing DeepLearning.AI video courses. Use this skill when processing new DeepLearning.AI courses, extracting and formatting 4-format dual-language subtitles, synthesizing Chinese Neural TTS dubbing with elastic timeline alignment and FFmpeg multi-track packaging, verifying asset integrity, or writing comprehensive architectural summary guides.",
+      "descriptionZh": "DeepLearning.AI 课程的标准化本地化流水线：四种双语字幕、神经网络中文配音、FFmpeg 多音轨封装与架构实战指南。",
+      "version": "",
+      "author": "qiq-mine",
+      "avatar": "deeplearning-ai-course-pipeline/assets/avatar.png",
+      "category": "education",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "deepseek-v4-ascend",
+      "path": "deepseek-v4-ascend",
+      "name": "deepseek-v4-ascend",
+      "nameZh": "DeepSeek V4 昇腾部署",
+      "description": "Deploy DeepSeek V4 on Ascend NPU with vllm-ascend — two topologies: single-node Docker (Flash w8a8) or multi-node Slurm+Apptainer cluster (Pro w4a8). OpenAI-compatible API, MTP speculative decoding, tool-call support. 昇腾框架选型指路：若使用华为官方 MindIE 推理引擎部署 Qwen 等模型见 qwen35-ascend-mindie。",
+      "descriptionZh": "在昇腾 NPU 上用 vllm-ascend 部署 DeepSeek V4，单机 Docker（Flash w8a8）或多机 Slurm 集群（Pro w4a8），支持 MTP 投机解码与工具调用。",
+      "version": "",
+      "author": "qiq-mine",
+      "avatar": "deepseek-v4-ascend/assets/avatar.png",
+      "category": "ai-infra",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "dify",
+      "path": "dify",
+      "name": "dify",
+      "nameZh": "Dify 全栈工程规范",
+      "description": "Dify 全栈软件工程规范与代码审查技能套件（面向生产级 LLM 应用开发）。深度适配 Google Antigravity、DeepSeek Harness (DSH) 与 Claude Code。涵盖 Python/Flask/SQLAlchemy 后端审查、React/Next.js/TypeScript 前端审查、组件架构设计、Vitest/RTL 前端测试与 Cucumber/Playwright 端到端自动化测试。Triggers: dify, /dify, dify code review, dify component, dify testing, dify e2e, dify全栈工程.",
+      "descriptionZh": "Dify 全栈生产级工程规范与代码审查套件，涵盖 Python 后端、React 前端、组件架构、行为测试与 Cucumber/Playwright 端到端测试。",
+      "version": "1.0.0",
+      "author": "langgenius",
+      "avatar": "dify/assets/avatar.png",
+      "category": "developer-tools",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "dl-ai-lesson",
+      "path": "dl-ai-lesson",
+      "name": "dl-ai-lesson",
+      "nameZh": "DL.AI 课程视频制作",
+      "description": "AI 技术讲解与 DeepLearning.AI 课程视频制作全流程。涵盖外网字幕提取、7 场景旁白翻译、HTML 故事板审阅门禁、TTS 语音合成（edge-tts/DashScope）、双渲染引擎（分支 A：Python/Pillow/ffmpeg 确定性渲染；分支 B：Remotion/React 审阅优先）以及小红书 3:4 竖版图文卡片与多集批量渲染。Triggers: dl-ai-lesson, /dl-ai-lesson, deeplearn-vp-create, 视频制作, AI课程视频, 课程视频, Remotion视频, 课程翻译配音, 课程搬运, 小红书图文卡片.",
+      "descriptionZh": "面向中文学习者的 AI 课程视频制作流程：字幕提取、分镜审阅、TTS 配音、Python 与 Remotion 双渲染，以及小红书宣发卡片。",
+      "version": "",
+      "author": "qiq-mine",
+      "avatar": "dl-ai-lesson/assets/avatar.png",
+      "category": "education",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "exam4ksb-extract",
+      "path": "exam4ksb-extract",
+      "name": "exam4ksb-extract",
+      "nameZh": "考试宝题目提取",
+      "description": "Extract exam questions from Examener (考试宝) — browser-console script (lightweight, no install) or Playwright automation (headless batch). 5 obfuscated font maps decoded offline, auto-pagination, dedup by title hash, JSON+Markdown export",
+      "descriptionZh": "从考试宝页面提取题目，离线解码混淆字体，支持浏览器控制台脚本与 Playwright 无头采集，自动翻页去重并导出 JSON 与 Markdown。",
+      "version": "",
+      "author": "qiq-mine",
+      "avatar": "exam4ksb-extract/assets/avatar.png",
+      "category": "data-collection",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "gerber-pcb-inspect",
+      "path": "gerber-pcb-inspect",
+      "name": "gerber-pcb-inspect",
+      "nameZh": "Gerber PCB 解析",
+      "description": "Parse RS-274X Gerber + Excellon drill files into structured data and per-layer renders so an agent can answer questions about a PCB panel: layer inventory, pad/hole counts, outline size, V-CUT, stamp holes and fiducials. Text first, image second, never guess numbers from raw coordinates.",
+      "descriptionZh": "解析 RS-274X Gerber 与 Excellon 钻孔，输出层清点、孔径孔数、外框尺寸和逐层渲染，用于检查 V-CUT、邮票孔、定位孔与 Mark 点。",
+      "version": "",
+      "author": "qiq-mine",
+      "avatar": "gerber-pcb-inspect/assets/avatar.png",
+      "category": "hardware",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "get-esm-api",
+      "path": "get-esm-api",
+      "name": "get-esm-api",
+      "nameZh": "ESM API 调用",
+      "description": "Call Huawei Cloud ESM API — IAM token auth, APIG AppCode, query capacity/alarms/audit logs/metrics, async billing SDR download",
+      "descriptionZh": "调用华为云 ESM API，完成 IAM Token 与 APIG AppCode 认证，查询容量、告警、审计、资产与计量话单。",
+      "version": "",
+      "author": "qiq-mine",
+      "avatar": "get-esm-api/assets/avatar.png",
+      "category": "cloud-infra",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "motion-showreel",
+      "path": "motion-showreel",
+      "name": "motion-showreel",
+      "nameZh": "编程式动效视频",
+      "description": "用代码制作图形、文字或界面动画视频，输出 MP4 和可编辑源码，最长 20 分钟。适用于动效作品集、产品片、UI 动效、动态排版、Logo 片头、生成艺术与讲解视频；支持独立选择 BGM/音效来源、用户口播，以及用用户提供的口播稿通过 TTS 合成语音。不用于实拍制作、写实人物生成或一般视频剪辑。",
+      "descriptionZh": "用代码制作图形、文字或界面动画视频，输出 MP4 和可编辑源码，支持口播、TTS 与最长 20 分钟的分章内容。",
+      "version": "",
+      "author": "qiq-mine",
+      "avatar": "motion-showreel/assets/avatar.png",
+      "category": "video",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "oh-context-mode",
+      "path": "oh-context-mode",
+      "name": "oh-context-mode",
+      "nameZh": "上下文防爆优化",
+      "description": "智能体上下文窗口防爆与降本优化技能（节省高达 98% Context）。 核心遵循“Think in Code”范式：智能体不是数据处理器，而是代码生成器。 在面对大规模输出、海量日志、大型 JSON、大量文件扫描、测试日志、Playwright 浏览器快照或 API 调试时， 严禁直接把原始数据 dump 到上下文；强制通过本地脚本沙箱执行、文件暂存与 SQLite FTS5/BM25 检索，仅向上下文返回提炼后的摘要。 当用户提到 \"context-mode\", \"oh-context-mode\", \"优化上下文\", \"节省token\", \"上下文超限\", \"大文件分析\", \"分析大量日志\", \"浏览器快照优化\" 时触发。",
+      "descriptionZh": "把海量日志和工具输出留在本地沙箱，用 SQLite 检索后只把摘要送回上下文，避免智能体上下文被原始数据撑爆。",
+      "version": "1.0.0",
+      "author": "mksglu",
+      "avatar": "oh-context-mode/assets/avatar.png",
+      "category": "developer-tools",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "oh-marketing-growth",
+      "path": "oh-marketing-growth",
+      "name": "oh-marketing-growth",
+      "nameZh": "技术营销与增长",
+      "description": "面向技术产品、AI 应用与开源项目的技术营销与增长工程全流程指南（基于开源 52K stars 项目 marketingskills）。 打破传统一次性提示词的随意性，将资深 CMO 与增长黑客的方法论沉淀为严谨的工程化流转框架： 1. 转化率优化 (CRO)：Landing Page 诊断、跳出率归因、转化漏斗修复； 2. 高转化技术文案 (Copywriting)：清晰优于炫技、核心价值主张 (Value Prop)、PAS/BAB 文案架构； 3. AI-SEO 与知识引擎优化：Schema 结构化标记、LLM/Perplexity 检索友好度、技术文档 SEO 架构； 4. 开发者产品发布与冷启动 (Launch Playbook)：GitHub README 爆款工程化排版、Show HN 发布策略； 5. 增长循环与科学 A/B 测试：指标量化、实验假设设计与最小闭环验证。 当用户提到 \"marketingskills\", \"oh-marketing-growth\", \"技术营销\", \"转化率优化\", \"CRO\", \"文案打磨\", \"AI-SEO\", \"README排版\", \"产品发布冷启动\" 时触发。",
+      "descriptionZh": "技术产品的营销与增长流程：转化率优化、高转化文案、AI-SEO、开发者产品冷启动，以及可量化的增长实验。",
+      "version": "1.0.0",
+      "author": "coreyhaines31",
+      "avatar": "oh-marketing-growth/assets/avatar.png",
+      "category": "marketing",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "oh-ponytail",
+      "path": "oh-ponytail",
+      "name": "oh-ponytail",
+      "nameZh": "极简代码阶梯法",
+      "description": "极简代码阶梯法（反过度工程与代码膨胀）。强制采用“最懒但切实有效”的最简、最短、依赖最少的解决方案。 遵循资深工程师思维法则：质疑需求存在必要性 (YAGNI)、优先复用现有库、优先使用语言标准库、优先平台原生特性、单行优先于多行、非必要不造轮子。 支持三种强度：lite（温和提示）、full（默认强制阶梯）、ultra（极致剪枝）。 用于任何编码、重构、Bug修复、依赖引入、方案设计与代码审查任务。 当用户提到 \"ponytail\", \"oh-ponytail\", \"极简实现\", \"反过度设计\", \"最简方案\", \"精简代码\", \"YAGNI\", \"减少依赖\", \"删除死代码\", 或抱怨代码臃肿时触发。",
+      "descriptionZh": "用极简阶梯约束实现：先质疑需求是否必要，再优先平台原生、标准库和最少代码，避免过度设计。",
+      "version": "1.0.0",
+      "author": "DietrichGebert",
+      "avatar": "oh-ponytail/assets/avatar.png",
+      "category": "developer-tools",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "oh-ruflo",
+      "path": "oh-ruflo",
+      "name": "oh-ruflo",
+      "nameZh": "多智能体蜂群编排",
+      "description": "企业级多智能体协同底座与蜂群编排技能（基于开源项目 Ruflo / 原 claude-flow）。 核心理念“Agent = Model + Harness”：模型负责推理思考，Harness 负责提供环境沙箱、跨会话记忆、314+ MCP 工具与分布式蜂群编排。 具备分层蜂群协调（Hierarchical Swarm）、防漂移拓扑架构（Anti-Drift Topology）、3 阶模型智能路由（确定性脚本→轻量模型→深度推理模型） 以及基于 HNSW 向量检索的长效持久记忆。 当任务涉及大型复杂项目重构、多角色协同开发、跨多机 Agent 联邦、或需要调度复杂 Agent Swarm 时触发。 触发词包括 \"ruflo\", \"oh-ruflo\", \"多agent编排\", \"agent swarm\", \"蜂群编排\", \"智能体协作\", \"多模型路由\" 等。",
+      "descriptionZh": "企业级多智能体协同底座：模型负责推理，Harness 提供沙箱、记忆与工具，并用分层蜂群和三阶模型路由组织协作。",
+      "version": "1.0.0",
+      "author": "ruvnet",
+      "avatar": "oh-ruflo/assets/avatar.png",
+      "category": "developer-tools",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "oh-teamai",
+      "path": "oh-teamai",
+      "name": "oh-teamai",
+      "nameZh": "团队 AI 资产中台",
+      "description": "团队级 AI 资产中台与配置同步治理技能（基于腾讯开源 TeamAI）。 负责统一团队内部所有成员的 AI 智能体配置：Skills、Rules、Prompt、MCP 配置与环境上下文， 支持在 16+ 款 AI 编程工具（Claude Code, Cursor, Windsurf, Antigravity, Roo Code, Copilot 等）间无缝分发与同步。 支持团队从零初始化 AI 知识仓库、成员加入与拉取更新、通过 PR/MR 审核共享新技能， 以及大型多代码库架构逆向沉淀（Team Wiki）与会话经验回流（Session Learning Share）。 当用户提到 \"teamai\", \"oh-teamai\", \"团队技能同步\", \"团队AI配置\", \"多工具AI同步\", \"团队AI仓库\", \"沉淀团队经验\" 时触发。",
+      "descriptionZh": "把 Skills、Rules 与 MCP 收成团队资产，在多种 AI 编程工具之间同步，并支持团队 Wiki 与会话经验回流。",
+      "version": "1.0.0",
+      "author": "Tencent",
+      "avatar": "oh-teamai/assets/avatar.png",
+      "category": "developer-tools",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "open-code-review",
+      "path": "open-code-review",
+      "name": "open-code-review",
+      "nameZh": "阿里开源代码审查",
+      "description": "阿里巴巴开源 AI 代码审查工具 suite（确定性工程 × Agent 混合驱动）。支持使用 `ocr` CLI 对 Git diff、指定 commit、分支对比或全量代码文件进行行级精准审查，支持全自动模式与委托模式（由宿主 Agent 执行审查、OCR 执行确定性规则匹配）。Triggers: open-code-review, ocr, 代码审查, code review, 审查代码, PR review. 选型指路：无 ocr CLI 环境时用 pstack 的 interrogate（纯 LLM 多模型对抗审查）；Python/React 技术栈专项清单用 dify 的 backend-code-review / frontend-code-review。",
+      "descriptionZh": "阿里巴巴开源的 AI 代码审查套件，用确定性规则筛文件、用 Agent 做行级审查，支持 CLI 全自动和委托宿主模型两种模式。",
+      "version": "1.0.0",
+      "author": "alibaba",
+      "avatar": "open-code-review/assets/avatar.png",
+      "category": "developer-tools",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "pstack",
+      "path": "pstack",
+      "name": "pstack",
+      "nameZh": "严谨软件工程套件",
+      "description": "pstack 严谨软件工程技能套件（深度适配 Antigravity / DSH / Claude Code）。包含 23 个工程原则 (principles)、23 个任务剧本 (playbooks)、模型分工调度 (setup-pstack / poteto-mode)、架构设计 (architect)、多模型对抗审查 (interrogate / arena / swarm)、代码去水 (unslop / no-comments) 及独立验证体系。当用户需要高质量代码交付、严谨排错、多模型协作或自动化开发流时使用。Triggers: pstack, poteto-mode, /setup-pstack, 严谨工程, 对抗审查, 架构设计, unslop, fearless parallelism. 仓库结构与团队规范层面见 ai-native-repo（AI Native Repo 标准：目录/AGENTS.md/harness/spec/SDD）。",
+      "descriptionZh": "严谨软件工程套件：工程原则、任务剧本、架构设计、多模型对抗审查、代码去水，以及独立的行为级验证。",
+      "version": "",
+      "author": "poteto",
+      "avatar": "pstack/assets/avatar.png",
+      "category": "developer-tools",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "qwen35-ascend-mindie",
+      "path": "qwen35-ascend-mindie",
+      "name": "qwen35-ascend-mindie",
+      "nameZh": "Qwen3.5 昇腾 MindIE",
+      "description": "Deploy Qwen3.5-35B on Ascend with Huawei MindIE inference engine — source env scripts, conf.json config, mindieservice_daemon startup, OpenAI-compatible API. 昇腾框架选型指路：MindIE 针对国产算子与图静态编译深度优化；若使用 vllm-ascend 框架部署 DeepSeek 等模型见 deepseek-v4-ascend。",
+      "descriptionZh": "在昇腾上用华为 MindIE 部署 Qwen3.5-35B，加载环境脚本和 conf.json，启动 mindieservice_daemon，并暴露 OpenAI 兼容接口。",
+      "version": "",
+      "author": "qiq-mine",
+      "avatar": "qwen35-ascend-mindie/assets/avatar.png",
+      "category": "ai-infra",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "sg-policy-deploy",
+      "path": "sg-policy-deploy",
+      "name": "sg-policy-deploy",
+      "nameZh": "安全组端口策略开通",
+      "description": "Deploy security group port policy on Huawei Cloud — parse work order (text/image), query SG by dest IP name, fail-closed validation, cleanup expired rules, add allow/deny rules. Triggers: sg-policy-deploy, /sg-policy-deploy, run-sg-policy-deploy, 安全组策略, 华为云安全组, 端口策略开通, 安全组工单.",
+      "descriptionZh": "从开通工单解析华为云安全组端口策略，先 dry-run 预审，再清理带有效期且已过期的规则，并添加放通或拒绝规则。",
+      "version": "",
+      "author": "qiq-mine",
+      "avatar": "sg-policy-deploy/assets/avatar.png",
+      "category": "cloud-infra",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "streamline",
+      "path": "streamline",
+      "name": "streamline",
+      "nameZh": "AI 长期项目护航",
+      "description": "AI 长期项目护航套件 — 从选型到发布的全生命周期工程实践。面向独立开发者和小团队，用 AI 长期开发复杂项目时，解决选型草率、方案看不懂、测试拖开发、疑难修不动、发版出事故等问题。底层按需调用 pstack 的工程纪律能力，用户不需要了解 pstack。本文件是套件总览与路由表；具体阶段由各子技能处理。Triggers: streamline, /streamline, 长期项目, 项目护航, AI开发管理, 项目阶段怎么走.",
+      "descriptionZh": "面向长期用 AI 做复杂项目的护航套件，把选型、方案、执行、测试、止损和发布收成可按阶段调用的工程实践。",
+      "version": "",
+      "author": "qiq-mine",
+      "avatar": "streamline/assets/avatar.png",
+      "category": "developer-tools",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    },
+    {
+      "slug": "video",
+      "path": "video",
+      "name": "video",
+      "nameZh": "视频制作",
+      "description": "When the user wants to create, generate, or produce video content using AI tools or programmatic frameworks. Also use when the user mentions 'video production,' 'AI video,' 'Remotion,' 'Hyperframes,' 'HeyGen,' 'Synthesia,' 'Veo,' 'Runway,' 'Kling,' 'Pika,' 'video generation,' 'AI avatar,' 'talking head video,' 'programmatic video,' 'video template,' 'explainer video,' 'product demo video,' 'video pipeline,' or 'make me a video.' Use this for video creation, generation, and production workflows. For video content strategy and what to post, see social-content. For paid video ad creative, see ad-creative.",
+      "descriptionZh": "用 AI 生成模型、数字人和编程式框架制作视频，覆盖产品演示、讲解片、社媒切片和端到端生成流水线。",
+      "version": "1.0.0",
+      "author": "qiq-mine",
+      "avatar": "video/assets/avatar.png",
+      "category": "video",
+      "rankings": [
+        "recommended"
+      ],
+      "published": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "published": true,
+  "name": "gerber-pcb-inspect",
+  "nameZh": "Gerber PCB 解析",
+  "description": "Parse RS-274X Gerber + Excellon drill files into structured data and per-layer renders so an agent can answer questions about a PCB panel: layer inventory, pad/hole counts, outline size, V-CUT, stamp holes and fiducials. Text first, image second, never guess numbers from raw coordinates.",
+  "descriptionZh": "解析 RS-274X Gerber 与 Excellon 钻孔，输出层清点、孔径孔数、外框尺寸和逐层渲染，用于检查 V-CUT、邮票孔、定位孔与 Mark 点。",
+  "version": "",
+  "author": "qiq-mine",
+  "category": "hardware",
+  "avatar": "assets/avatar.png",
+  "rankings": [
+    "recommended"
+  ]
+}

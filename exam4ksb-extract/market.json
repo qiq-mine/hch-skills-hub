@@ -1,0 +1,14 @@
+{
+  "published": true,
+  "name": "exam4ksb-extract",
+  "nameZh": "考试宝题目提取",
+  "description": "Extract exam questions from Examener (考试宝) — browser-console script (lightweight, no install) or Playwright automation (headless batch). 5 obfuscated font maps decoded offline, auto-pagination, dedup by title hash, JSON+Markdown export",
+  "descriptionZh": "从考试宝页面提取题目，离线解码混淆字体，支持浏览器控制台脚本与 Playwright 无头采集，自动翻页去重并导出 JSON 与 Markdown。",
+  "version": "",
+  "author": "qiq-mine",
+  "category": "data-collection",
+  "avatar": "assets/avatar.png",
+  "rankings": [
+    "recommended"
+  ]
+}

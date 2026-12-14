@@ -1,0 +1,14 @@
+{
+  "published": true,
+  "name": "sg-policy-deploy",
+  "nameZh": "安全组端口策略开通",
+  "description": "Deploy security group port policy on Huawei Cloud — parse work order (text/image), query SG by dest IP name, fail-closed validation, cleanup expired rules, add allow/deny rules. Triggers: sg-policy-deploy, /sg-policy-deploy, run-sg-policy-deploy, 安全组策略, 华为云安全组, 端口策略开通, 安全组工单.",
+  "descriptionZh": "从开通工单解析华为云安全组端口策略，先 dry-run 预审，再清理带有效期且已过期的规则，并添加放通或拒绝规则。",
+  "version": "",
+  "author": "qiq-mine",
+  "category": "cloud-infra",
+  "avatar": "assets/avatar.png",
+  "rankings": [
+    "recommended"
+  ]
+}
