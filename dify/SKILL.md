@@ -27,14 +27,14 @@ Dify 是一套支撑全球顶尖开源 LLM 应用开发平台的技术工程规�
                                           │     ├─ A11y 无障碍 / Dify UI 契约 / 数据状态
                                           │     └─ 运行时不变量 / 重渲染性能 / 测试覆盖
                                           │
-目标任务 ──▶ /dify (或直接调用对应子技能) ──┼── [组件编写] how-to-write-component
+目标任务 ──▶ /dify (或直接调用对应子技能) ──┼── [组件编写] component-guidelines
                                           │     ├─ 容器与展示解耦 / 状态生命周期分级
                                           │     └─ 浮层契约 / Effect 严管 / Tailwind v4
                                           │
                                           ├── [前端测试] frontend-testing
                                           │     └─ Vitest + RTL / 行为测试优先 / 系统边界 Mock
                                           │
-                                          └── [端到端测试] e2e-cucumber-playwright
+                                          └── [端到端测试] e2e-testing
                                                 └─ Cucumber BDD + Playwright / Web-first 断言
 ```
 
@@ -59,7 +59,7 @@ Dify 是一套支撑全球顶尖开源 LLM 应用开发平台的技术工程规�
   - **运行时稳定不变量**：Workflow 节点与 RAG Pipe 独立挂载上下文防护。
   - **性能与测试**：消除大树无效重渲染、避免请求瀑布、补全回归用例。
 
-### 3. 组件设计与编写规范 ([`how-to-write-component`](./skills/how-to-write-component/SKILL.md))
+### 3. 组件设计与编写规范 ([`component-guidelines`](./skills/component-guidelines/SKILL.md))
 - **定位**：编写或重构 React/TypeScript 组件时的架构指南。
 - **核心指导**：
   - **组件边界**：容器组件 (Container) 与展示组件 (Presentation) 清晰解耦。
@@ -74,7 +74,7 @@ Dify 是一套支撑全球顶尖开源 LLM 应用开发平台的技术工程规�
   - **查询优先级**：`getByRole` > `getByLabelText` > `getByPlaceholderText` > `getByText`。
   - **交互模拟与 Mock 边界**：基于 `user-event` 进行事件派发；仅在网络层 (MSW) 与浏览器特有 API 处进行 Mock，严禁 Mock 内部子组件。
 
-### 5. 端到端自动化测试 ([`e2e-cucumber-playwright`](./skills/e2e-cucumber-playwright/SKILL.md))
+### 5. 端到端自动化测试 ([`e2e-testing`](./skills/e2e-testing/SKILL.md))
 - **定位**：基于 Cucumber BDD (Gherkin) 与 Playwright 的全链路集成测试。
 - **核心指导**：
   - **双引擎分工**：Cucumber 管理业务场景语言与 Hook 生命周期；Playwright 负责高保真浏览器执行与 Web-first 异步断言。
@@ -125,9 +125,9 @@ Dify 是一套支撑全球顶尖开源 LLM 应用开发平台的技术工程规�
 - 直接通过斜杠命令调用指定技能：
   - 审查后端变更：`/backend-code-review [可指定文件或diff]`
   - 审查前端变更：`/frontend-code-review [可指定组件]`
-  - 指导编写组件：`/how-to-write-component [要开发的组件需求]`
+  - 指导编写组件：`/component-guidelines [要开发的组件需求]`
   - 编写前端单测：`/frontend-testing [待测组件]`
-  - 编写 E2E 用例：`/e2e-cucumber-playwright [业务场景需求]`
+  - 编写 E2E 用例：`/e2e-testing [业务场景需求]`
   - 全套件总览：`/dify`
 
 ### 在 DeepSeek Harness (DSH) 中使用

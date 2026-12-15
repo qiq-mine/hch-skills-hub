@@ -25,7 +25,7 @@ During refactors, trace the interaction being moved through its real consumer. N
 
 Check that the changed owner still handles reachable empty, loading, and missing optional-data states, and that primitive wrappers preserve accessible semantics and the public controlled-state contract. Report the actual lost behavior or explicit rule violation; use the package testing policy when assessing regression coverage.
 
-[Interactions]: ../../how-to-write-component/references/interactions.md
-[Ownership]: ../../how-to-write-component/references/ownership.md
-[Runtime]: ../../how-to-write-component/references/runtime.md
-[State]: ../../how-to-write-component/references/state.md
+[Interactions]: ../../component-guidelines/references/interactions.md
+[Ownership]: ../../component-guidelines/references/ownership.md
+[Runtime]: ../../component-guidelines/references/runtime.md
+[State]: ../../component-guidelines/references/state.md

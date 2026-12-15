@@ -1,0 +1,13 @@
+{
+  "published": true,
+  "name": "ai-video",
+  "nameZh": "视频制作",
+  "description": "When the user wants to create, generate, or produce video content using AI tools or programmatic frameworks. Also use when the user mentions 'video production,' 'AI video,' 'Remotion,' 'Hyperframes,' 'HeyGen,' 'Synthesia,' 'Veo,' 'Runway,' 'Kling,' 'Pika,' 'video generation,' 'AI avatar,' 'talking head video,' 'programmatic video,' 'video template,' 'explainer video,' 'product demo video,' 'video pipeline,' or 'make me a video.' Use this for video creation, generation, and production workflows. For video content strategy and what to post, see social-content. For paid video ad creative, see ad-creative.",
+  "descriptionZh": "用 AI 生成模型、数字人和编程式框架制作视频，覆盖产品演示、讲解片、社媒切片和端到端生成流水线。",
+  "version": "1.0.0",
+  "author": "qiq-mine",
+  "category": "video",
+  "rankings": [
+    "recommended"
+  ]
+}

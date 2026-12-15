@@ -285,14 +285,14 @@ CAT = {
     "hardware": "#3f8f5a", "video": "#e0705a", "marketing": "#e58a4a",
 }
 GLYPHS = {
-    "agent-relay": g_agent_relay, "ai-native-repo": g_ai_native_repo, "bms-create-ims": g_bms_create_ims,
-    "creating-architecture-web-explainers": g_explainers, "deeplearning-ai-course-pipeline": g_dl_course,
-    "deepseek-v4-ascend": g_deepseek, "dify": g_dify, "dl-ai-lesson": g_dl_lesson,
-    "exam4ksb-extract": g_exam, "gerber-pcb-inspect": g_gerber, "get-esm-api": g_esm_api,
-    "motion-showreel": g_motion, "oh-context-mode": g_context, "oh-marketing-growth": g_marketing,
-    "oh-ponytail": g_ponytail, "oh-ruflo": g_ruflo, "oh-teamai": g_teamai, "open-code-review": g_ocr,
-    "pstack": g_pstack, "qwen35-ascend-mindie": g_qwen, "sg-policy-deploy": g_sg,
-    "streamline": g_streamline, "video": g_video,
+    "agent-relay": g_agent_relay, "ai-native-repo": g_ai_native_repo, "bms-private-image": g_bms_create_ims,
+    "architecture-explainer": g_explainers, "dl-course-pipeline": g_dl_course,
+    "deepseek-ascend-deploy": g_deepseek, "dify": g_dify, "dl-course-video": g_dl_lesson,
+    "examener-extract": g_exam, "gerber-pcb-inspect": g_gerber, "esm-api": g_esm_api,
+    "motion-showreel": g_motion, "context-optimizer": g_context, "marketing-growth": g_marketing,
+    "minimal-code": g_ponytail, "agent-swarm": g_ruflo, "team-ai-assets": g_teamai, "open-code-review": g_ocr,
+    "pstack": g_pstack, "qwen-ascend-mindie": g_qwen, "security-group-policy": g_sg,
+    "streamline": g_streamline, "ai-video": g_video,
 }
 
 
