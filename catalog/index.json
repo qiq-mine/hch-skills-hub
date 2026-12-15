@@ -11,7 +11,7 @@
       "descriptionZh": "一句话把边界清楚的任务委托给 Claude Code、Codex、Antigravity、DeepSeek Harness、Grok、Kimi 等 CLI，返回结构化结果并续接原会话。",
       "version": "1.0.0",
       "author": "qiq-mine",
-      "avatar": "agent-relay/assets/avatar.png",
+      "avatar": "",
       "category": "developer-tools",
       "rankings": [
         "recommended"
@@ -27,7 +27,7 @@
       "descriptionZh": "团队级代码仓库的 AI 编程工程标准：目录分级、AGENTS.md、harness.yaml、spec 与 changes 提案流，以及 SDD 五阶段与质量门禁。",
       "version": "",
       "author": "qiq-mine",
-      "avatar": "ai-native-repo/assets/avatar.png",
+      "avatar": "",
       "category": "developer-tools",
       "rankings": [
         "recommended"
@@ -43,7 +43,7 @@
       "descriptionZh": "华为云裸金属服务器私有镜像制作指南，覆盖虚拟机内的 OS 安装、分区、驱动、Cloud-Init、网络配置、安全加固与清理。",
       "version": "",
       "author": "qiq-mine",
-      "avatar": "bms-create-ims/assets/avatar.png",
+      "avatar": "",
       "category": "cloud-infra",
       "rankings": [
         "recommended"
@@ -59,7 +59,7 @@
       "descriptionZh": "把技术栈、系统架构、调用链、数据流或技术对比，做成中文单文件 Web 解释器或可编辑的 Archscribe 架构图。",
       "version": "",
       "author": "qiq-mine",
-      "avatar": "creating-architecture-web-explainers/assets/avatar.png",
+      "avatar": "",
       "category": "visualization",
       "rankings": [
         "recommended"
@@ -75,7 +75,7 @@
       "descriptionZh": "DeepLearning.AI 课程的标准化本地化流水线：四种双语字幕、神经网络中文配音、FFmpeg 多音轨封装与架构实战指南。",
       "version": "",
       "author": "qiq-mine",
-      "avatar": "deeplearning-ai-course-pipeline/assets/avatar.png",
+      "avatar": "",
       "category": "education",
       "rankings": [
         "recommended"
@@ -91,7 +91,7 @@
       "descriptionZh": "在昇腾 NPU 上用 vllm-ascend 部署 DeepSeek V4，单机 Docker（Flash w8a8）或多机 Slurm 集群（Pro w4a8），支持 MTP 投机解码与工具调用。",
       "version": "",
       "author": "qiq-mine",
-      "avatar": "deepseek-v4-ascend/assets/avatar.png",
+      "avatar": "",
       "category": "ai-infra",
       "rankings": [
         "recommended"
@@ -107,7 +107,7 @@
       "descriptionZh": "Dify 全栈生产级工程规范与代码审查套件，涵盖 Python 后端、React 前端、组件架构、行为测试与 Cucumber/Playwright 端到端测试。",
       "version": "1.0.0",
       "author": "langgenius",
-      "avatar": "dify/assets/avatar.png",
+      "avatar": "",
       "category": "developer-tools",
       "rankings": [
         "recommended"
@@ -123,7 +123,7 @@
       "descriptionZh": "面向中文学习者的 AI 课程视频制作流程：字幕提取、分镜审阅、TTS 配音、Python 与 Remotion 双渲染，以及小红书宣发卡片。",
       "version": "",
       "author": "qiq-mine",
-      "avatar": "dl-ai-lesson/assets/avatar.png",
+      "avatar": "",
       "category": "education",
       "rankings": [
         "recommended"
@@ -139,7 +139,7 @@
       "descriptionZh": "从考试宝页面提取题目，离线解码混淆字体，支持浏览器控制台脚本与 Playwright 无头采集，自动翻页去重并导出 JSON 与 Markdown。",
       "version": "",
       "author": "qiq-mine",
-      "avatar": "exam4ksb-extract/assets/avatar.png",
+      "avatar": "",
       "category": "data-collection",
       "rankings": [
         "recommended"
@@ -155,7 +155,7 @@
       "descriptionZh": "解析 RS-274X Gerber 与 Excellon 钻孔，输出层清点、孔径孔数、外框尺寸和逐层渲染，用于检查 V-CUT、邮票孔、定位孔与 Mark 点。",
       "version": "",
       "author": "qiq-mine",
-      "avatar": "gerber-pcb-inspect/assets/avatar.png",
+      "avatar": "",
       "category": "hardware",
       "rankings": [
         "recommended"
@@ -171,7 +171,7 @@
       "descriptionZh": "调用华为云 ESM API，完成 IAM Token 与 APIG AppCode 认证，查询容量、告警、审计、资产与计量话单。",
       "version": "",
       "author": "qiq-mine",
-      "avatar": "get-esm-api/assets/avatar.png",
+      "avatar": "",
       "category": "cloud-infra",
       "rankings": [
         "recommended"
@@ -187,7 +187,7 @@
       "descriptionZh": "用代码制作图形、文字或界面动画视频，输出 MP4 和可编辑源码，支持口播、TTS 与最长 20 分钟的分章内容。",
       "version": "",
       "author": "qiq-mine",
-      "avatar": "motion-showreel/assets/avatar.png",
+      "avatar": "",
       "category": "video",
       "rankings": [
         "recommended"
@@ -203,7 +203,7 @@
       "descriptionZh": "把海量日志和工具输出留在本地沙箱，用 SQLite 检索后只把摘要送回上下文，避免智能体上下文被原始数据撑爆。",
       "version": "1.0.0",
       "author": "mksglu",
-      "avatar": "oh-context-mode/assets/avatar.png",
+      "avatar": "",
       "category": "developer-tools",
       "rankings": [
         "recommended"
@@ -219,7 +219,7 @@
       "descriptionZh": "技术产品的营销与增长流程：转化率优化、高转化文案、AI-SEO、开发者产品冷启动，以及可量化的增长实验。",
       "version": "1.0.0",
       "author": "coreyhaines31",
-      "avatar": "oh-marketing-growth/assets/avatar.png",
+      "avatar": "",
       "category": "marketing",
       "rankings": [
         "recommended"
@@ -235,7 +235,7 @@
       "descriptionZh": "用极简阶梯约束实现：先质疑需求是否必要，再优先平台原生、标准库和最少代码，避免过度设计。",
       "version": "1.0.0",
       "author": "DietrichGebert",
-      "avatar": "oh-ponytail/assets/avatar.png",
+      "avatar": "",
       "category": "developer-tools",
       "rankings": [
         "recommended"
@@ -251,7 +251,7 @@
       "descriptionZh": "企业级多智能体协同底座：模型负责推理，Harness 提供沙箱、记忆与工具，并用分层蜂群和三阶模型路由组织协作。",
       "version": "1.0.0",
       "author": "ruvnet",
-      "avatar": "oh-ruflo/assets/avatar.png",
+      "avatar": "",
       "category": "developer-tools",
       "rankings": [
         "recommended"
@@ -267,7 +267,7 @@
       "descriptionZh": "把 Skills、Rules 与 MCP 收成团队资产，在多种 AI 编程工具之间同步，并支持团队 Wiki 与会话经验回流。",
       "version": "1.0.0",
       "author": "Tencent",
-      "avatar": "oh-teamai/assets/avatar.png",
+      "avatar": "",
       "category": "developer-tools",
       "rankings": [
         "recommended"
@@ -283,7 +283,7 @@
       "descriptionZh": "阿里巴巴开源的 AI 代码审查套件，用确定性规则筛文件、用 Agent 做行级审查，支持 CLI 全自动和委托宿主模型两种模式。",
       "version": "1.0.0",
       "author": "alibaba",
-      "avatar": "open-code-review/assets/avatar.png",
+      "avatar": "",
       "category": "developer-tools",
       "rankings": [
         "recommended"
@@ -299,7 +299,7 @@
       "descriptionZh": "严谨软件工程套件：工程原则、任务剧本、架构设计、多模型对抗审查、代码去水，以及独立的行为级验证。",
       "version": "",
       "author": "poteto",
-      "avatar": "pstack/assets/avatar.png",
+      "avatar": "",
       "category": "developer-tools",
       "rankings": [
         "recommended"
@@ -315,7 +315,7 @@
       "descriptionZh": "在昇腾上用华为 MindIE 部署 Qwen3.5-35B，加载环境脚本和 conf.json，启动 mindieservice_daemon，并暴露 OpenAI 兼容接口。",
       "version": "",
       "author": "qiq-mine",
-      "avatar": "qwen35-ascend-mindie/assets/avatar.png",
+      "avatar": "",
       "category": "ai-infra",
       "rankings": [
         "recommended"
@@ -331,7 +331,7 @@
       "descriptionZh": "从开通工单解析华为云安全组端口策略，先 dry-run 预审，再清理带有效期且已过期的规则，并添加放通或拒绝规则。",
       "version": "",
       "author": "qiq-mine",
-      "avatar": "sg-policy-deploy/assets/avatar.png",
+      "avatar": "",
       "category": "cloud-infra",
       "rankings": [
         "recommended"
@@ -347,7 +347,7 @@
       "descriptionZh": "面向长期用 AI 做复杂项目的护航套件，把选型、方案、执行、测试、止损和发布收成可按阶段调用的工程实践。",
       "version": "",
       "author": "qiq-mine",
-      "avatar": "streamline/assets/avatar.png",
+      "avatar": "",
       "category": "developer-tools",
       "rankings": [
         "recommended"
@@ -363,7 +363,7 @@
       "descriptionZh": "用 AI 生成模型、数字人和编程式框架制作视频，覆盖产品演示、讲解片、社媒切片和端到端生成流水线。",
       "version": "1.0.0",
       "author": "qiq-mine",
-      "avatar": "video/assets/avatar.png",
+      "avatar": "",
       "category": "video",
       "rankings": [
         "recommended"
