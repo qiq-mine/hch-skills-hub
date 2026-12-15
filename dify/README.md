@@ -13,9 +13,9 @@ Dify 是目前全球最受欢迎的开源 LLM 应用与 Agent 编排框架之一
 
 1. **`backend-code-review`**：Python / Flask / SQLAlchemy 后端分层与高并发审查
 2. **`frontend-code-review`**：React / Next.js / TypeScript 前端架构与可访问性审查
-3. **`how-to-write-component`**：生产级 React 组件设计规范与状态所有权指南
+3. **`component-guidelines`**：生产级 React 组件设计规范与状态所有权指南
 4. **`frontend-testing`**：Vitest & React Testing Library (RTL) 行为测试优先规范
-5. **`e2e-cucumber-playwright`**：Cucumber BDD (Gherkin) + Playwright 端到端测试体系
+5. **`e2e-testing`**：Cucumber BDD (Gherkin) + Playwright 端到端测试体系
 
 所有引用的规范文档（共 15 篇权威指南）已完整本地化内置于 `docs/` 目录中，确保所有链接百分百可达，离线与沙箱环境零故障运行。
 
@@ -44,8 +44,8 @@ Dify 是目前全球最受欢迎的开源 LLM 应用与 Agent 编排框架之一
   - **性能与测试 (`performance.md` & `testing.md`)**：消灭无效重渲染、避免瀑布式请求、补齐回归测试。
   - **代码与样式质量 (`code-quality.md`)**：严格类型安全、Tailwind v4 标准类名。
 
-### 3. 组件设计规范 (`how-to-write-component`)
-- **入口**：`/how-to-write-component`
+### 3. 组件设计规范 (`component-guidelines`)
+- **入口**：`/component-guidelines`
 - **目标技术栈**：React / Next.js / TypeScript
 - **决策维度**：
   - **边界所有权 (`ownership.md`)**：单一职责、状态存放层级判定、避免 Prop Drilling。
@@ -63,8 +63,8 @@ Dify 是目前全球最受欢迎的开源 LLM 应用与 Agent 编排框架之一
   - **真实交互模拟**：始终使用 `@testing-library/user-event` 替代底层 `fireEvent`。
   - **Mock 纪律**：仅在网络层 (MSW) 与浏览器特定 API 处 Mock，严禁 Mock 内部组件或 internal hooks。
 
-### 5. 端到端自动化测试 (`e2e-cucumber-playwright`)
-- **入口**：`/e2e-cucumber-playwright`
+### 5. 端到端自动化测试 (`e2e-testing`)
+- **入口**：`/e2e-testing`
 - **目标技术栈**：Cucumber.js (BDD/Gherkin) / Playwright / TypeScript
 - **核心标准**：
   - **双引擎分工**：Cucumber 管理业务场景描述与 Hook 生命周期；Playwright 提供高保真无头浏览器驱动。
@@ -115,9 +115,9 @@ Dify 是目前全球最受欢迎的开源 LLM 应用与 Agent 编排框架之一
 - `/dify` — 查看套件总览并规划全栈开发任务
 - `/backend-code-review` — 审查后端变更
 - `/frontend-code-review` — 审查前端变更
-- `/how-to-write-component` — 寻求组件设计与重构指引
+- `/component-guidelines` — 寻求组件设计与重构指引
 - `/frontend-testing` — 编写前端行为单元测试
-- `/e2e-cucumber-playwright` — 编写与审查端到端测试
+- `/e2e-testing` — 编写与审查端到端测试
 
 ### 在 DeepSeek Harness (DSH) 中使用
 - 将 `dify` 目录挂载为 DSH 技能包，智能体根据审查对象或开发需求自动分发对应规则包。

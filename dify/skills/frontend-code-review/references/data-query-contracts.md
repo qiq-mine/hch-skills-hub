@@ -24,5 +24,5 @@ Review explicit team conventions as contracts, including direct generated option
 
 Report the violated rule and applicable scope or the concrete failing path. Do not invent runtime impact when the finding is a team-convention violation.
 
-[Data and queries]: ../../how-to-write-component/references/data.md
-[State ownership]: ../../how-to-write-component/references/state.md
+[Data and queries]: ../../component-guidelines/references/data.md
+[State ownership]: ../../component-guidelines/references/state.md

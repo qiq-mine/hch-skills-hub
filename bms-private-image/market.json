@@ -1,0 +1,13 @@
+{
+  "published": true,
+  "name": "bms-private-image",
+  "nameZh": "BMS 裸金属私有镜像",
+  "description": "华为云裸金属服务器 (BMS) 私有镜像制作指南 —— 虚拟机内部配置阶段。This skill covers OS installation, partitioning, driver setup, Cloud-Init configuration, security hardening, and cleanup inside the VM. The user handles VM creation and final image export. Triggers: 裸金属服务器, BMS, 私有镜像制作, Cloud-Init, Hi1822, vroce, HPD, bms-network-config, UltraPath, FusionServer/TaiShan drivers, serial console login, partition schemes.",
+  "descriptionZh": "华为云裸金属服务器私有镜像制作指南，覆盖虚拟机内的 OS 安装、分区、驱动、Cloud-Init、网络配置、安全加固与清理。",
+  "version": "",
+  "author": "qiq-mine",
+  "category": "cloud-infra",
+  "rankings": [
+    "recommended"
+  ]
+}

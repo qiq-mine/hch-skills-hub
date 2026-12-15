@@ -13,9 +13,9 @@ This suite migrates and adapts the official Dify skills located in `.agents/skil
 
 1. **`backend-code-review`**: Python / Flask / SQLAlchemy backend layering and concurrency review
 2. **`frontend-code-review`**: React / Next.js / TypeScript frontend architecture, a11y, and performance review
-3. **`how-to-write-component`**: Production-grade React component architecture and state ownership guide
+3. **`component-guidelines`**: Production-grade React component architecture and state ownership guide
 4. **`frontend-testing`**: Behavior-driven Vitest & React Testing Library (RTL) testing guide
-5. **`e2e-cucumber-playwright`**: Cucumber BDD (Gherkin) + Playwright end-to-end testing suite
+5. **`e2e-testing`**: Cucumber BDD (Gherkin) + Playwright end-to-end testing suite
 
 All 15 authoritative referenced guides have been bundled into the local `docs/` directory, ensuring 100% relative link resolution and offline capability.
 
@@ -44,8 +44,8 @@ All 15 authoritative referenced guides have been bundled into the local `docs/` 
   - **Performance & Testing (`performance.md` & `testing.md`)**: Eliminate unnecessary re-renders, avoid waterfalls, regression testing.
   - **Code Quality (`code-quality.md`)**: Type safety, Tailwind v4 canonical utilities.
 
-### 3. `how-to-write-component`
-- **Trigger**: `/how-to-write-component`
+### 3. `component-guidelines`
+- **Trigger**: `/component-guidelines`
 - **Target Stack**: React / Next.js / TypeScript
 - **Topics**:
   - **Ownership (`ownership.md`)**: Single responsibility, state placement tiering, avoiding prop drilling.
@@ -63,8 +63,8 @@ All 15 authoritative referenced guides have been bundled into the local `docs/` 
   - **Interaction Simulation**: Always prefer `@testing-library/user-event` over `fireEvent`.
   - **Mocking Boundaries**: Mock only at external network (MSW) or browser API boundaries; never mock internal child components.
 
-### 5. `e2e-cucumber-playwright`
-- **Trigger**: `/e2e-cucumber-playwright`
+### 5. `e2e-testing`
+- **Trigger**: `/e2e-testing`
 - **Target Stack**: Cucumber.js (BDD/Gherkin) / Playwright / TypeScript
 - **Guidelines**:
   - **Engine Roles**: Cucumber for scenario semantics and lifecycle; Playwright for browser execution.

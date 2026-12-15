@@ -1,0 +1,13 @@
+{
+  "published": true,
+  "name": "esm-api",
+  "nameZh": "ESM API 调用",
+  "description": "Call Huawei Cloud ESM API — IAM token auth, APIG AppCode, query capacity/alarms/audit logs/metrics, async billing SDR download",
+  "descriptionZh": "调用华为云 ESM API，完成 IAM Token 与 APIG AppCode 认证，查询容量、告警、审计、资产与计量话单。",
+  "version": "",
+  "author": "qiq-mine",
+  "category": "cloud-infra",
+  "rankings": [
+    "recommended"
+  ]
+}
